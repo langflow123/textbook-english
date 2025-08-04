@@ -1,0 +1,25 @@
+{
+  "name": "english-tutor-chatbot",
+  "version": "1.0.0",
+  "description": "Basic English tutor chatbot with audio and AI feedback",
+  "main": "index.html",
+  "scripts": {
+    "build": "echo 'No build process needed'",
+    "dev": "netlify dev"
+  },
+  "dependencies": {
+    "node-fetch": "^2.6.7"
+  },
+  "devDependencies": {
+    "netlify-cli": "^17.0.0"
+  },
+  "keywords": [
+    "english",
+    "tutor",
+    "chatbot",
+    "ai",
+    "education"
+  ],
+  "author": "Mario Alvarez",
+  "license": "MIT"
+}

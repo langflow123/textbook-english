@@ -1,0 +1,64 @@
+{
+  "questions": [
+    {
+      "question": "What is your name?",
+      "translation": "¿Cómo te llamas?",
+      "audio": "/audio/what_is_your_name.mp3",
+      "expectedAnswers": ["my name is", "i am", "i'm"]
+    },
+    {
+      "question": "How are you?",
+      "translation": "¿Cómo estás?",
+      "audio": "/audio/how_are_you.mp3",
+      "expectedAnswers": ["i am fine", "i'm fine", "i am good", "i'm good", "i am well", "i'm well"]
+    },
+    {
+      "question": "Where do you live?",
+      "translation": "¿Dónde vives?",
+      "audio": "/audio/where_do_you_live.mp3",
+      "expectedAnswers": ["i live in", "i'm from", "i am from"]
+    },
+    {
+      "question": "What do you do for work?",
+      "translation": "¿A qué te dedicas?",
+      "audio": "/audio/what_do_you_do_for_work.mp3",
+      "expectedAnswers": ["i work as", "i am a", "i'm a", "i work in"]
+    },
+    {
+      "question": "What time is it?",
+      "translation": "¿Qué hora es?",
+      "audio": "/audio/what_time_is_it.mp3",
+      "expectedAnswers": ["it is", "it's"]
+    },
+    {
+      "question": "What color do you like?",
+      "translation": "¿Qué color te gusta?",
+      "audio": "/audio/what_color_do_you_like.mp3",
+      "expectedAnswers": ["i like", "my favorite color is"]
+    },
+    {
+      "question": "How old are you?",
+      "translation": "¿Cuántos años tienes?",
+      "audio": "/audio/how_old_are_you.mp3",
+      "expectedAnswers": ["i am", "i'm"]
+    },
+    {
+      "question": "What is your favorite food?",
+      "translation": "¿Cuál es tu comida favorita?",
+      "audio": "/audio/what_is_your_favorite_food.mp3",
+      "expectedAnswers": ["i like", "my favorite food is", "i love"]
+    },
+    {
+      "question": "Do you have any brothers or sisters?",
+      "translation": "¿Tienes hermanos o hermanas?",
+      "audio": "/audio/do_you_have_siblings.mp3",
+      "expectedAnswers": ["yes, i have", "no, i don't", "i have", "i don't have"]
+    },
+    {
+      "question": "What is your favorite day of the week?",
+      "translation": "¿Cuál es tu día favorito de la semana?",
+      "audio": "/audio/favorite_day.mp3",
+      "expectedAnswers": ["my favorite day is", "i like"]
+    }
+  ]
+}

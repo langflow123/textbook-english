@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>English Tutor Chatbot</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div id="app">
+        <h1>English Tutor Chatbot</h1>
+        <div id="question-container">
+            <p id="question">Loading question...</p>
+            <audio id="audio" controls></audio>
+            <button id="translate-btn">Show Translation</button>
+            <p id="translation" style="display: none;"></p>
+        </div>
+        <div id="answer-container">
+            <input type="text" id="user-answer" placeholder="Type your answer here">
+            <button id="submit-btn">Submit</button>
+        </div>
+        <div id="feedback-container">
+            <p id="feedback"></p>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
